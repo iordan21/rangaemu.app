@@ -22,7 +22,7 @@
 
   <main class="conteudo texto">
     <h1>Privacidade</h1>
-    <p class="data">Atualizado em 26/11/2026, na versão 1.8.0.</p>
+    <p class="data">Atualizado em 26/11/2026, na versão 1.8.1.</p>
 
     <p>O Ranga Emu é um programa para Windows. Seus jogos, BIOS, chaves e configurações ficam no seu PC. Esta página diz o que sai dele, para onde vai e por quê.</p>
 
@@ -52,12 +52,13 @@
     <h2>Relatório de erro</h2>
     <p>Quando um jogo fecha com erro, o Ranga pergunta se você quer <strong>Enviar ao Ranga</strong>. Só vai se você apertar o botão. Nada é enviado sozinho.</p>
     <ul>
-      <li><strong>O que vai:</strong> a versão do Ranga, o console, o emulador, o nome e o serial do jogo, o código do erro, quantos segundos o jogo rodou e o final dos logs daquela vez.</li>
+      <li><strong>O que vai:</strong> a versão do Ranga, o console, o emulador, o nome e o serial do jogo, o código do erro, em qual arquivo do programa ele caiu (só o nome do arquivo, sem pasta), quantos segundos o jogo rodou e o final dos logs daquela vez.</li>
       <li><strong>O que é tirado dos logs antes:</strong> seu nome de usuário do Windows, a pasta do seu usuário, o nome do PC, e-mails, endereços IP e linhas com senha ou token.</li>
       <li><strong>O que não vai:</strong> saves, jogos, BIOS, chaves dos consoles, sua conta e seu IP.</li>
       <li><strong>Para onde:</strong> para o projeto do Ranga no <a href="https://sentry.io">Sentry</a>, um serviço de relatórios de erro, com os dados na União Europeia. O Sentry está configurado para não guardar o IP nem a cidade. Só o dono do Ranga vê, e serve só para achar e consertar o que quebra.</li>
     </ul>
     <p>O botão <strong>Gerar .zip</strong> faz o mesmo relatório como arquivo no seu PC, sem enviar nada.</p>
+    <p>Quando o jogo cai, o Ranga também grava um <code>queda.dmp</code> na pasta de logs do jogo. Ele fica só no seu PC e nunca é enviado, porque pode ter qualquer coisa que estava na memória.</p>
 
     <h2>O que o Ranga nunca faz</h2>
     <ul>
