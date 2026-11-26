@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacidade do Ranga Emu</title>
+  <meta name="description" content="O que o Ranga Emu guarda, o que envia e o que nunca sai do seu PC.">
+  <meta name="theme-color" content="#0b0c0f">
+  <link rel="icon" href="icone.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="conteudo">
+      <a class="marca" href="./"><img src="icone.svg" alt="">Ranga Emu</a>
+      <nav class="menu">
+        <a href="./">Início</a>
+        <a href="https://github.com/iordan21/Ranga-EMU">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="conteudo texto">
+    <h1>Privacidade</h1>
+    <p class="data">Atualizado em 26/11/2026, na versão 1.8.0.</p>
+
+    <p>O Ranga Emu é um programa para Windows. Seus jogos, BIOS, chaves e configurações ficam no seu PC. Esta página diz o que sai dele, para onde vai e por quê.</p>
+
+    <h2>Sem conta, nada é enviado sobre você</h2>
+    <p>Dá para usar o Ranga sem conta. Nesse caso ele só fala com a internet para:</p>
+    <ul>
+      <li>conferir e baixar atualizações e os núcleos dos consoles (no GitHub do projeto);</li>
+      <li>baixar capas de jogos;</li>
+      <li>as salas de jogo online, quando você entra numa.</li>
+    </ul>
+
+    <h2>Conta e amigos</h2>
+    <p>A conta é opcional e não pede e-mail, telefone nem nome verdadeiro. Ela fica no servidor do Ranga (Cloudflare) e guarda:</p>
+    <ul>
+      <li>o nome que você escolher, com a tag de 4 números (Nome#1234);</li>
+      <li>a senha e o código de recuperação, <strong>só em forma embaralhada</strong> (PBKDF2), sem como ler de volta;</li>
+      <li>um código embaralhado do PC que criou a conta, usado só para limitar 3 contas por PC e para bloquear quem foi banido;</li>
+      <li>foto, capa e o cartão do perfil, se você puser;</li>
+      <li>amizades, pedidos, bloqueios, grupos e as mensagens do chat;</li>
+      <li>imagens mandadas no chat, apagadas sozinhas depois de 30 dias;</li>
+      <li>denúncias, quando alguém denuncia uma conversa.</li>
+    </ul>
+
+    <h2>Save na nuvem</h2>
+    <p>Só se você ligar. Os arquivos das pastas que você manda para a nuvem (saves e ajustes dos emuladores) ficam no servidor, presos à sua conta, e só ela baixa de volta.</p>
+
+    <h2>Relatório de erro</h2>
+    <p>Quando um jogo fecha com erro, o Ranga pergunta se você quer <strong>Enviar ao Ranga</strong>. Só vai se você apertar o botão. Nada é enviado sozinho.</p>
+    <ul>
+      <li><strong>O que vai:</strong> a versão do Ranga, o console, o emulador, o nome e o serial do jogo, o código do erro, quantos segundos o jogo rodou e o final dos logs daquela vez.</li>
+      <li><strong>O que é tirado dos logs antes:</strong> seu nome de usuário do Windows, a pasta do seu usuário, o nome do PC, e-mails, endereços IP e linhas com senha ou token.</li>
+      <li><strong>O que não vai:</strong> saves, jogos, BIOS, chaves dos consoles, sua conta e seu IP.</li>
+      <li><strong>Para onde:</strong> para o projeto do Ranga no <a href="https://sentry.io">Sentry</a>, um serviço de relatórios de erro, com os dados na União Europeia. O Sentry está configurado para não guardar o IP nem a cidade. Só o dono do Ranga vê, e serve só para achar e consertar o que quebra.</li>
+    </ul>
+    <p>O botão <strong>Gerar .zip</strong> faz o mesmo relatório como arquivo no seu PC, sem enviar nada.</p>
+
+    <h2>O que o Ranga nunca faz</h2>
+    <ul>
+      <li>Não tem anúncio nem rastreador.</li>
+      <li>Não vende nem passa seus dados para ninguém.</li>
+      <li>Não envia seus jogos, BIOS ou chaves para lugar nenhum.</li>
+    </ul>
+
+    <h2>Apagar sua conta</h2>
+    <p>Para apagar a conta e tudo que está ligado a ela (perfil, amizades, mensagens e saves na nuvem), mande um e-mail para <a href="mailto:nadroi.dev@gmail.com">nadroi.dev@gmail.com</a> do jeito que preferir, dizendo o seu Nome#1234. A conta é apagada em até 15 dias.</p>
+
+    <h2>Contato</h2>
+    <p>Dúvidas sobre privacidade: <a href="mailto:nadroi.dev@gmail.com">nadroi.dev@gmail.com</a>.</p>
+  </main>
+
+  <footer class="rodape">
+    <div class="conteudo">
+      <nav>
+        <a href="./">Início</a>
+        <a href="https://github.com/iordan21/Ranga-EMU">Código no GitHub</a>
+        <a href="mailto:nadroi.dev@gmail.com">nadroi.dev@gmail.com</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
